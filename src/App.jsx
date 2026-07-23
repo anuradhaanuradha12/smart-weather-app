@@ -61,7 +61,7 @@ function App() {
   };
 
   const generateAIPrediction = async (locationName, weather) => {
-    const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
+    const apiKey = "AQ.Ab8RN6LGpPgPt-6-o4HdoKThb-cMaMGdUgc6jGMtT4SOsfFfCA";
     
     if (!apiKey) {
       throw new Error("Gemini API key is missing. Please check your .env file.");
